@@ -1,0 +1,66 @@
+{
+  "sessions": [
+    {
+      "session_id": "6d6f81f9-90d0-42a9-b4bc-5b79542ced41",
+      "session_start": "2025-10-23T10:04:22.567196",
+      "user_role": "User",
+      "actions": [
+        {
+          "timestamp": "2025-10-23T10:05:03.397989",
+          "action": "load_dicom",
+          "file": "1.3.12.2.1107.5.1.7.111606.30000023012807495390300000329",
+          "series_uid": "1.3.12.2.1107.5.1.7.111606.30000023012807495390300000329"
+        }
+      ]
+    },
+    {
+      "session_id": "6433620a-e056-407d-a7ec-a0c24f3a07c9",
+      "session_start": "2025-10-23T10:05:30.955842",
+      "user_role": "User",
+      "actions": [
+        {
+          "timestamp": "2025-10-23T10:06:15.313068",
+          "action": "load_dicom",
+          "file": "1.3.12.2.1107.5.1.7.111606.30000023012807495390300000329",
+          "series_uid": "1.3.12.2.1107.5.1.7.111606.30000023012807495390300000329"
+        }
+      ]
+    },
+    {
+      "session_id": "3a25548f-8ef0-490f-b3c9-9f37fba10006",
+      "session_start": "2025-10-23T10:13:42.277505",
+      "user_role": "User",
+      "actions": [
+        {
+          "timestamp": "2025-10-23T10:14:14.676444",
+          "action": "load_dicom",
+          "file": "1.3.12.2.1107.5.1.7.111606.30000023012807495390300000329",
+          "series_uid": "1.3.12.2.1107.5.1.7.111606.30000023012807495390300000329"
+        },
+        {
+          "timestamp": "2025-10-23T10:14:29.087729",
+          "action": "view_statistics",
+          "stats_summary": {
+            "shape": [
+              2108,
+              512,
+              512
+            ],
+            "min_hu": -8192.0,
+            "max_hu": 3483.0,
+            "mean_hu": -1066.2196702667613,
+            "std_hu": 860.3848792746569,
+            "median_hu": -998.0,
+            "total_voxels": 552599552,
+            "patient_name": "KRYSY PF^KRYSY",
+            "patient_id": "KRYSY",
+            "study_date": "20230128",
+            "modality": "CT",
+            "series_description": "Thorax 0,60 Br60 S5",
+            "num_slices": 2108
+          }
+        }
+      ]
+    }
+  ]
+}
